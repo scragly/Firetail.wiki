@@ -19,7 +19,7 @@ Next up, lets create a folder to put the Firetail files into with the following:
 
 After that, clone the Firetail files into the directory using:
 
-`git clone https://github.com/shibdib/Firetail.git /opt/Firetail`
+`sudo git clone https://github.com/shibdib/Firetail.git /opt/Firetail`
 
 ### Step 3: Setup Dependency Links
 Now, change your directory to where we just clone the Firetail files using:
