@@ -28,7 +28,7 @@ Now, change your directory to where we just clone the Firetail files using:
 
 then run:
 
-`pip3 install --process-dependency-links -e`
+`pip3 install --process-dependency-links Pipfile`
 
 
 ### Step 4: Configuration
