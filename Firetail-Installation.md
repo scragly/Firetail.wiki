@@ -10,7 +10,7 @@ I'll be updating this with a couple of scripts to mostly automate this once I've
 ### Step 1: Prerequisites
 Lets install some prereqs so everything actually runs. Hop on your sudo user and run the following:
 
-`sudo apt install -y git python3.5-dev python3-pip ffmpeg libffi-dev libnacl-dev`
+`sudo apt install -y git python3-pip ffmpeg libffi-dev libnacl-dev`
 
 ### Step 2: Clone the Repo
 Next up, lets create a folder to put the Firetail files into with the following:
