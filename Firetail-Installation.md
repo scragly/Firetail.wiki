@@ -2,9 +2,17 @@
 I'll be updating this with a couple of scripts to mostly automate this once I've got the time, but for now this should be an easy to follow guide for you guys. Currently, this will be written with Ubuntu in mind, but I will update with a CentOS section and possibly a Windows Server section.
 
 ## Requirements:
-**_A VPS or other machine running Ubuntu 18.04 LTS or Ubuntu 20.04 LTS._** Do not use any earlier releases, as they are EoL.
+1. A VPS or other machine running Ubuntu 18.04 LTS or Ubuntu 20.04 LTS
 
-**_An SSH client for remote access._** I personally recommend [MobaXTerm](https://mobaxterm.mobatek.net/) and [Termius](https://termius.com/). They are probably the best full-featured SSH clients out there.
+   Do not use any earlier releases, as they are EoL.
+
+2. An SSH client for remote access
+
+   I personally recommend [MobaXTerm](https://mobaxterm.mobatek.net/) and [Termius](https://termius.com/). They are probably the best full-featured SSH clients out there.
+
+3. A Discord bot application
+
+   You can create a Discord application on the [Developer Portal](https://discordapp.com/developers/applications).
 
 
 ### Step 1: Prerequisites
